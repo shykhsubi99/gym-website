@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.vercel
+phone-address.txt
+# old 3D files that are no longer used
+public/hdri/
+src/components/Barbell3D.jsx
+src/components/barbellScene.js
+src/components/Barbell.jsx
+src/components/PlanLoader.jsx
